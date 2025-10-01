@@ -1,0 +1,1 @@
+Move site-packages to C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib
